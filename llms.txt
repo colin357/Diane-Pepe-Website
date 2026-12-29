@@ -34,12 +34,12 @@
 
 ## Pages
 
-- [Home](https://www.dianepepe.com/): Overview, process, loan programs, client reviews, service areas
-- [About Diane](https://www.dianepepe.com/about): Her story from pharmacist to loan officer
-- [Loan Programs](https://www.dianepepe.com/loan-programs): Each program explained — who it is for and what it requires
-- [Home Equity Optimizer](https://www.dianepepe.com/equity-optimizer): How the Fairway Home Equity Optimizer works, key facts, FAQs, and a calculator comparing payoff time and interest with a traditional mortgage
-- [USDA loans in Elbert County](https://www.dianepepe.com/usda-loans-elbert-county): Who does USDA home loans in Elizabeth, Kiowa and rural Elbert County, Colorado; eligibility map, income limits, acreage, wells and septic
-- [Mortgage Questions](https://www.dianepepe.com/faq): Plain-language answers on down payments, credit, pre-approval, closing costs, rates, refinancing, and Colorado and Nebraska assistance programs
+- [Home](https://www.loansbydianep.com/): Overview, process, loan programs, client reviews, service areas
+- [About Diane](https://www.loansbydianep.com/about): Her story from pharmacist to loan officer
+- [Loan Programs](https://www.loansbydianep.com/loan-programs): Each program explained — who it is for and what it requires
+- [Home Equity Optimizer](https://www.loansbydianep.com/equity-optimizer): How the Fairway Home Equity Optimizer works, key facts, FAQs, and a calculator comparing payoff time and interest with a traditional mortgage
+- [USDA loans in Elbert County](https://www.loansbydianep.com/usda-loans-elbert-county): Who does USDA home loans in Elizabeth, Kiowa and rural Elbert County, Colorado; eligibility map, income limits, acreage, wells and septic
+- [Mortgage Questions](https://www.loansbydianep.com/faq): Plain-language answers on down payments, credit, pre-approval, closing costs, rates, refinancing, and Colorado and Nebraska assistance programs
 
 ## What clients say
 
